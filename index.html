@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ШУ КОФЕ — наши ссылки</title>
+<meta name="description" content="ШУ КОФЕ — мы варим ароматный кофе высшего качества. Отзывы, соцсети и контакты наших заведений.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%234b3621'/><text x='50' y='68' font-size='52' font-family='Arial' font-weight='900' fill='%23fff' text-anchor='middle'>ШУ</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Oswald:wght@500;600;700&family=PT+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --brown:#4b3621;
+    --caramel:#a97c50;
+    --card:#fffdf9;
+    --panel:#f6ece0;
+    --panel-border:#e9d9c4;
+    --line:#ece1d2;
+    --dark:#1d1410;
+    --text:#3a2c1e;
+    --muted:#8a7a67;
+    --vk:#0077ff;
+    --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{
+    font-family:'PT Serif',Georgia,serif;
+    color:var(--text);
+    background:
+      radial-gradient(rgba(75,54,33,.06) 1.5px, transparent 1.6px) 0 0/26px 26px,
+      linear-gradient(160deg,#f7f0e6 0%,#efe2d2 45%,#e9dbc8 100%);
+    min-height:100vh;
+    padding:22px 14px 40px;
+  }
+  .page{display:flex;justify-content:center}
+  .card{
+    position:relative;width:100%;max-width:440px;
+    background:rgba(255,252,247,.85);backdrop-filter:blur(8px);
+    border-radius:28px;
+    box-shadow:0 24px 60px rgba(75,54,33,.18), 0 2px 8px rgba(75,54,33,.08);
+    overflow:hidden;padding-bottom:26px;
+  }
+
+  /* ===== Обложка ===== */
+  .cover{
+  position:relative;height:235px;
+  background:
+    linear-gradient(to bottom, rgba(29,20,16,.25) 0%, rgba(255,252,247,0) 30%, rgba(255,252,247,.95) 96%),
+    url('cover.jpg') center/cover no-repeat;
+}
+
+  /* ===== Аватар ===== */
+  .avatar{
+    position:relative;z-index:3;width:112px;height:112px;margin:-56px auto 0;
+    background:var(--card);border:5px solid var(--card);border-radius:50%;
+    box-shadow:0 10px 28px rgba(75,54,33,.22);
+    display:flex;align-items:center;justify-content:center;
+    animation:pop .6s ease both;
+  }
+  .avatar svg{height:82px}
+
+  /* ===== Бренд ===== */
+  .brand{text-align:center;padding:14px 24px 4px;position:relative;z-index:2}
+  .brand h1{
+    font-family:'Oswald',Arial,sans-serif;font-weight:700;font-size:44px;
+    letter-spacing:8px;color:var(--brown);text-transform:uppercase;line-height:1;
+  }
+  .brand h1 .cursive{
+    display:block;font-family:'Marck Script',cursive;font-size:34px;
+    letter-spacing:1px;color:var(--caramel);text-transform:none;margin-top:2px;
+  }
+  .slogan{margin-top:10px;font-style:italic;color:var(--muted);font-size:15px;line-height:1.5}
+  .divider{display:flex;align-items:center;gap:10px;max-width:260px;margin:16px auto 0;color:var(--caramel);opacity:.8}
+  .divider::before,.divider::after{content:"";flex:1;height:1px;background:var(--panel-border)}
+
+  /* ===== Шаурма на фоне ===== */
+  .shawarma{
+    position:absolute;z-index:0;top:57%;left:50%;
+    transform:translate(-50%,-50%) rotate(-4deg);
+    width:250px;opacity:.55;filter:saturate(.55);pointer-events:none;
+  }
+
+  /* ===== Отзывы ===== */
+  .reviews{
+    position:relative;z-index:2;margin:22px 18px 0;background:var(--panel);
+    border:1px solid var(--panel-border);border-radius:22px;padding:22px 20px;text-align:center;
+  }
+  .reviews h2{font-family:'Oswald',sans-serif;font-weight:600;font-size:21px;color:var(--brown);letter-spacing:.5px}
+  .reviews p{margin-top:8px;font-size:13.5px;color:var(--muted);line-height:1.55}
+  .btn-dark{
+    display:flex;align-items:center;justify-content:center;gap:10px;margin-top:14px;
+    background:var(--dark);color:#fff;font-family:'Oswald',sans-serif;
+    font-size:14.5px;font-weight:500;letter-spacing:.4px;text-decoration:none;
+    padding:14px 16px;border-radius:14px;
+    transition:transform .18s ease, box-shadow .18s ease, background .18s;
+  }
+  .btn-dark:hover{transform:translateY(-2px);background:#2a1d15;box-shadow:0 10px 22px rgba(29,20,16,.3)}
+  .btn-dark:active{transform:translateY(0)}
+  .btn-dark svg{width:22px;height:22px;flex:none}
+
+  /* ===== Карточки ===== */
+  .links{position:relative;z-index:2;margin:18px 18px 0;display:flex;flex-direction:column;gap:12px}
+  .section-label{
+    font-family:var(--sans);font-size:12px;font-weight:600;
+    letter-spacing:3px;text-transform:uppercase;color:#b6ab9c;
+    text-align:center;margin:10px 0 0;
+  }
+  .link-card{
+    display:flex;align-items:center;gap:14px;
+    background:#fff;border:1px solid rgba(0,0,0,.04);border-radius:16px;
+    padding:13px 16px;text-decoration:none;color:var(--text);
+    box-shadow:0 3px 12px rgba(75,54,33,.07);
+    transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .link-card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(75,54,33,.13)}
+  .link-card:active{transform:scale(.99)}
+  .chip{
+    width:44px;height:44px;border-radius:12px;flex:none;
+    display:flex;align-items:center;justify-content:center;
+    font-family:var(--sans);font-weight:700;font-size:17px;letter-spacing:.5px;
+  }
+  .chip svg{width:24px;height:24px}
+
+  /* Разные стили плашек VK */
+  .chip.vk-blue{background:var(--vk);color:#fff}
+  .chip.vk-orange{background:#fbeedd;color:#ff7a00}
+  .chip.vk-dark{background:#f0ede8;color:#2c2420}
+  .chip.vk-light{background:#fff;color:var(--vk);border:1px solid #e8e4df}
+
+  .link-text{flex:1;display:flex;flex-direction:column;gap:2px;min-width:0}
+  .link-text .title{font-family:var(--sans);font-weight:700;font-size:15.5px;color:#241a12;letter-spacing:.2px}
+  .link-text .sub{font-family:var(--sans);font-size:12.5px;color:#9a9086;line-height:1.35}
+  .arrow{flex:none;color:#cfc6ba;transition:transform .18s ease,color .18s}
+  .link-card:hover .arrow{transform:translateX(3px);color:var(--caramel)}
+  .info-card{cursor:default}
+  .info-card:hover{transform:none;box-shadow:0 3px 12px rgba(75,54,33,.07)}
+  footer{position:relative;z-index:2;margin-top:24px;text-align:center;font-size:12px;color:#b3a48f;letter-spacing:.4px}
+  @keyframes pop{from{opacity:0;transform:scale(.8)}to{opacity:1;transform:scale(1)}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="page">
+  <div class="card">
+
+    <div class="cover"></div>
+
+    <div class="avatar" aria-label="Логотип ШУ КОФЕ">
+      <svg viewBox="0 0 120 150" fill="none">
+        <g fill="#4b3621">
+          <rect x="16" y="12" width="9" height="90" rx="1"/>
+          <rect x="35" y="12" width="9" height="90" rx="1"/>
+          <rect x="54" y="12" width="9" height="90" rx="1"/>
+          <rect x="16" y="94" width="47" height="10" rx="1"/>
+          <path d="M84 12h9v84c0 13-8 21-21 21h-7v-10h5c9 0 14-5 14-13z"/>
+        </g>
+        <text x="61" y="143" text-anchor="middle" font-family="Oswald, Arial, sans-serif"
+              font-size="15" letter-spacing="6" fill="#4b3621">КОФЕ</text>
+      </svg>
+    </div>
+
+    <header class="brand">
+     <h1>ШУ</h1>
+      <p class="slogan">Мы варим ароматный кофе высшего качества.</p>
+      <div class="divider" aria-hidden="true">☕</div>
+    </header>
+
+    <svg class="shawarma" viewBox="0 0 220 220" aria-hidden="true">
+      <g transform="rotate(-26 110 110)">
+        <path d="M70 42 Q110 30 150 42 L142 172 Q110 184 78 172 Z" fill="#d8c4a4"/>
+        <path d="M70 42 Q110 30 150 42 L146 92 Q110 102 74 92 Z" fill="#e7d7bc"/>
+        <path d="M72 44 Q92 30 112 37 Q132 30 148 44 Q136 54 110 52 Q84 54 72 44Z" fill="#a3ad7e"/>
+        <path d="M84 37 Q102 26 118 33 Q133 26 142 37 Q128 45 110 43 Q92 45 84 37Z" fill="#c08a68"/>
+        <path d="M96 31 Q110 24 124 31 Q116 39 110 37 Q104 39 96 31Z" fill="#b0855c"/>
+        <path d="M78 122 Q110 134 142 122" stroke="#c2ab87" stroke-width="4" fill="none"/>
+        <path d="M80 152 Q110 162 140 152" stroke="#c2ab87" stroke-width="3" fill="none"/>
+      </g>
+    </svg>
+
+    <!-- Отзывы -->
+    <section class="reviews">
+      <h2>Оцените нас на картах</h2>
+      <p>Будем благодарны за вашу оценку и честный отзыв.<br>Спасибо, что выбираете нас!</p>
+
+      <a class="btn-dark" target="_blank" rel="noopener"
+         href="https://yandex.ru/maps/org/kofe_shu/218768399820?si=tx8kaxtg9q4mhyqbqe5rb3zk8m">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#fc3f1d"/>
+          <text x="12" y="16.8" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#fff">Я</text></svg>
+        Отзыв в Яндекс Картах
+      </a>
+
+      <a class="btn-dark" target="_blank" rel="noopener"
+         href="https://2gis.ru/chajkovskij/firm/70000001076339426/tab/reviews">
+        <svg viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="#1fa463"/>
+          <text x="12" y="16.5" text-anchor="middle" font-family="Arial" font-size="11" font-weight="700" fill="#fff">2Г</text></svg>
+        Отзывы на 2ГИС
+      </a>
+    </section>
+
+    <!-- Сообщества -->
+    <section class="links">
+
+      <!-- КОФЕЙНЯ ШУ — поднялась наверх -->
+      <a class="link-card" target="_blank" rel="noopener" href="https://vk.ru/coffeeshu">
+        <span class="chip vk-dark">VK</span>
+        <span class="link-text">
+          <span class="title">КОФЕЙНЯ ШУ в ВК</span>
+          <span class="sub">Кофейня</span>
+        </span>
+        <svg class="arrow" width="9" height="16" viewBox="0 0 9 16"><path d="M1 1l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+
+      <!-- Наш канал — иконка СМС (голубой пузырь) -->
+      <a class="link-card" target="_blank" rel="noopener" href="https://vk.ru/im/channels/-230746884">
+        <span class="chip" style="background:#e3f2fd">
+          <svg viewBox="0 0 24 24" fill="#2196f3">
+            <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H5.17L4 17.17V4h16v12z"/>
+            <path d="M7 9h2v2H7zm4 0h2v2h-2zm4 0h2v2h-2z"/>
+          </svg>
+        </span>
+        <span class="link-text">
+          <span class="title">Наш канал</span>
+          <span class="sub">Новости и акции</span>
+        </span>
+        <svg class="arrow" width="9" height="16" viewBox="0 0 9 16"><path d="M1 1l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+
+      <div class="section-label">Наши заведения</div>
+
+      <!-- ВООМ -->
+      <a class="link-card" target="_blank" rel="noopener" href="https://vk.ru/shaurmaboom59">
+        <span class="chip vk-blue">VK</span>
+        <span class="link-text">
+          <span class="title">ВООМ в ВК</span>
+          <span class="sub">фастфуд</span>
+        </span>
+        <svg class="arrow" width="9" height="16" viewBox="0 0 9 16"><path d="M1 1l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+
+      <!-- ФАННИ — опустилась в список заведений -->
+      <a class="link-card" target="_blank" rel="noopener" href="https://vk.ru/funny_cafe">
+        <span class="chip vk-orange">VK</span>
+        <span class="link-text">
+          <span class="title">ФАННИ в ВК</span>
+          <span class="sub">Кафе и развлечения</span>
+        </span>
+        <svg class="arrow" width="9" height="16" viewBox="0 0 9 16"><path d="M1 1l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+
+      <!-- ВОЛНА -->
+      <a class="link-card" target="_blank" rel="noopener" href="https://vk.ru/volna_chaik_dining">
+        <span class="chip vk-light">VK</span>
+        <span class="link-text">
+          <span class="title">ВОЛНА в ВК</span>
+          <span class="sub">Столовая</span>
+        </span>
+        <svg class="arrow" width="9" height="16" viewBox="0 0 9 16"><path d="M1 1l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+
+      <!-- Часы работы -->
+      <div class="link-card info-card">
+        <span class="chip" style="background:#f1e9df"><svg viewBox="0 0 24 24" fill="none" stroke="#a97c50" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
+        <span class="link-text">
+          <span class="title">Ждём вас ежедневно:</span>
+          <span class="sub">Пн – Пт с 9:00 – 20:00<br>Сб – Вс с 10:00 – 20:00</span>
+        </span>
+      </div>
+
+      <!-- Звонок -->
+      <a class="link-card" href="tel:+79223109408">
+        <span class="chip" style="background:#e9f4ec"><svg viewBox="0 0 24 24" fill="#2e7d32"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></span>
+        <span class="link-text">
+          <span class="title">Позвонить</span>
+          <span class="sub">+7 (922) 310-94-08</span>
+        </span>
+        <svg class="arrow" width="9" height="16" viewBox="0 0 9 16"><path d="M1 1l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+
+    </section>
+
+    <footer>© ШУ КОФЕ — сеть кофеен</footer>
+  </div>
+</main>
+</body>
+</html>
